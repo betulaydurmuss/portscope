@@ -1,0 +1,440 @@
+{
+  "id": 1,
+  "started": "2026-12-07T10:56:11.8742023Z",
+  "finished": "2026-12-07T10:56:15.5109754Z",
+  "targets": [
+    "127.0.0.1"
+  ],
+  "ports": "63025,63026,63027,63028,63029,63030,63031,63032,63033,63034,63035,63036,63037",
+  "probed": 13,
+  "closed": 0,
+  "filtered": 0,
+  "open": [
+    {
+      "host": "127.0.0.1",
+      "port": 63025,
+      "state": "open",
+      "rtt_ms": 1.228,
+      "banner": "SSH-2.0-OpenSSH_7.4\\r\\n",
+      "match": {
+        "service": "ssh",
+        "product": "OpenSSH",
+        "version": "7.4"
+      },
+      "at": "2026-12-07T10:56:11.8772697Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63026,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13\\r\\n",
+      "match": {
+        "service": "ssh",
+        "product": "OpenSSH",
+        "version": "9.6p1"
+      },
+      "at": "2026-12-07T10:56:11.8796268Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63027,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "HTTP/1.1 200 OK\\r\\nServer: nginx/1.18.0\\r\\nContent-Type: text/html\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n",
+      "probe": "http",
+      "match": {
+        "service": "http",
+        "product": "nginx",
+        "version": "1.18.0",
+        "info": "status 200"
+      },
+      "at": "2026-12-07T10:56:11.8823453Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63028,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "HTTP/1.1 200 OK\\r\\nServer: Apache\\r\\nContent-Type: text/html\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n",
+      "probe": "http",
+      "match": {
+        "service": "http",
+        "product": "Apache",
+        "info": "status 200"
+      },
+      "at": "2026-12-07T10:56:11.8845522Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63029,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "+PONG\\r\\n",
+      "probe": "redis",
+      "match": {
+        "service": "redis",
+        "product": "Redis",
+        "auth": "none"
+      },
+      "at": "2026-12-07T10:56:11.8871966Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63030,
+      "state": "open",
+      "rtt_ms": 0.507,
+      "banner": "-NOAUTH Authentication required.\\r\\n",
+      "probe": "http",
+      "match": {
+        "service": "redis",
+        "product": "Redis",
+        "auth": "required"
+      },
+      "at": "2026-12-07T10:56:11.8899352Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63031,
+      "state": "open",
+      "rtt_ms": 0.527,
+      "banner": "220 mail.demo.example ESMTP Postfix\\r\\n",
+      "match": {
+        "service": "smtp",
+        "product": "Postfix"
+      },
+      "at": "2026-12-07T10:56:11.8920435Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63032,
+      "state": "open",
+      "rtt_ms": 0.507,
+      "banner": "220 (vsFTPd 3.0.3)\\r\\n",
+      "match": {
+        "service": "ftp",
+        "product": "vsFTPd",
+        "version": "3.0.3"
+      },
+      "at": "2026-12-07T10:56:11.8948549Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63033,
+      "state": "open",
+      "rtt_ms": 0.533,
+      "banner": "\\xff\\xfd\\x18\\xff\\xfd \\xff\\xfd#\\r\\ndemo-host login: ",
+      "match": {
+        "service": "telnet"
+      },
+      "at": "2026-12-07T10:56:11.8971136Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63034,
+      "state": "open",
+      "rtt_ms": 0.522,
+      "banner": "\\x10\\x00\\x00\\x00\\n5.7.33-log\\x00\\x08\\x00\\x00\\x00",
+      "match": {
+        "service": "mysql",
+        "product": "MySQL",
+        "version": "5.7.33"
+      },
+      "at": "2026-12-07T10:56:11.8998682Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63035,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "VERSION 1.6.21\\r\\n",
+      "probe": "memcached",
+      "match": {
+        "service": "memcached",
+        "product": "memcached",
+        "version": "1.6.21",
+        "auth": "none"
+      },
+      "at": "2026-12-07T10:56:11.9021681Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63036,
+      "state": "open",
+      "rtt_ms": 0,
+      "banner": "RFB 003.008\\n",
+      "match": {
+        "service": "vnc",
+        "product": "VNC",
+        "version": "003.008"
+      },
+      "at": "2026-12-07T10:56:11.9049716Z"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 63037,
+      "state": "open",
+      "rtt_ms": 0.645,
+      "match": {
+        "service": "unknown",
+        "info": "silent"
+      },
+      "at": "2026-12-07T10:56:11.9073239Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "1966693326",
+      "rule": "redis-noauth",
+      "title": "Redis answers without authentication",
+      "severity": "critical",
+      "technique": {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services",
+        "tactic": "Lateral Movement"
+      },
+      "host": "127.0.0.1",
+      "port": 63029,
+      "service": "redis",
+      "detail": "PING answered with PONG",
+      "fix": "Bind Redis to localhost or a private interface and set requirepass or ACL users."
+    },
+    {
+      "id": "25a65b8d8b",
+      "rule": "telnet",
+      "title": "Telnet login exposed",
+      "severity": "high",
+      "technique": {
+        "id": "T1133",
+        "name": "External Remote Services",
+        "tactic": "Initial Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63033,
+      "service": "telnet",
+      "detail": "telnet",
+      "fix": "Disable telnetd; use SSH with keys."
+    },
+    {
+      "id": "9d839c70c1",
+      "rule": "database",
+      "title": "Database port reachable",
+      "severity": "high",
+      "technique": {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application",
+        "tactic": "Initial Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63034,
+      "service": "mysql",
+      "detail": "MySQL 5.7.33",
+      "fix": "Bind the database to a private interface and firewall it to application hosts."
+    },
+    {
+      "id": "9fd7dadfce",
+      "rule": "memcached-open",
+      "title": "memcached reachable",
+      "severity": "high",
+      "technique": {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services",
+        "tactic": "Lateral Movement"
+      },
+      "host": "127.0.0.1",
+      "port": 63035,
+      "service": "memcached",
+      "detail": "memcached 1.6.21",
+      "fix": "Listen on localhost only (-l 127.0.0.1) and disable UDP (-U 0)."
+    },
+    {
+      "id": "6288e21fa2",
+      "rule": "vnc",
+      "title": "VNC reachable",
+      "severity": "high",
+      "technique": {
+        "id": "T1021.005",
+        "name": "Remote Services: VNC",
+        "tactic": "Lateral Movement"
+      },
+      "host": "127.0.0.1",
+      "port": 63036,
+      "service": "vnc",
+      "detail": "VNC 003.008",
+      "fix": "Reach VNC through SSH or a VPN only."
+    },
+    {
+      "id": "5fc2440de2",
+      "rule": "ssh-outdated",
+      "title": "Outdated OpenSSH",
+      "severity": "medium",
+      "technique": {
+        "id": "T1021.004",
+        "name": "Remote Services: SSH",
+        "tactic": "Lateral Movement"
+      },
+      "host": "127.0.0.1",
+      "port": 63025,
+      "service": "ssh",
+      "detail": "OpenSSH 7.4",
+      "fix": "Upgrade OpenSSH through the distribution's packages."
+    },
+    {
+      "id": "1a6926993c",
+      "rule": "ftp",
+      "title": "FTP exposed",
+      "severity": "medium",
+      "technique": {
+        "id": "T1133",
+        "name": "External Remote Services",
+        "tactic": "Initial Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63032,
+      "service": "ftp",
+      "detail": "vsFTPd 3.0.3",
+      "fix": "Replace with SFTP or FTPS."
+    },
+    {
+      "id": "d1433799b6",
+      "rule": "ssh-exposed",
+      "title": "SSH open to password guessing",
+      "severity": "low",
+      "technique": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "tactic": "Credential Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63025,
+      "service": "ssh",
+      "detail": "OpenSSH 7.4",
+      "fix": "Allow keys only (PasswordAuthentication no) and rate-limit with a firewall or fail2ban."
+    },
+    {
+      "id": "d1433499b6",
+      "rule": "ssh-exposed",
+      "title": "SSH open to password guessing",
+      "severity": "low",
+      "technique": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "tactic": "Credential Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63026,
+      "service": "ssh",
+      "detail": "OpenSSH 9.6p1",
+      "fix": "Allow keys only (PasswordAuthentication no) and rate-limit with a firewall or fail2ban."
+    },
+    {
+      "id": "850a056d44",
+      "rule": "version-disclosure",
+      "title": "Banner discloses software version",
+      "severity": "low",
+      "technique": {
+        "id": "T1592.002",
+        "name": "Gather Victim Host Information: Software",
+        "tactic": "Reconnaissance"
+      },
+      "host": "127.0.0.1",
+      "port": 63027,
+      "service": "http",
+      "detail": "nginx 1.18.0",
+      "fix": "Hide versions where the software allows it (server_tokens off, ServerTokens Prod)."
+    },
+    {
+      "id": "11fe13c633",
+      "rule": "redis-auth",
+      "title": "Redis reachable, password protected",
+      "severity": "low",
+      "technique": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "tactic": "Credential Access"
+      },
+      "host": "127.0.0.1",
+      "port": 63030,
+      "service": "redis",
+      "detail": "NOAUTH on PING",
+      "fix": "Keep Redis off untrusted networks even with a password."
+    },
+    {
+      "id": "8507006d44",
+      "rule": "version-disclosure",
+      "title": "Banner discloses software version",
+      "severity": "low",
+      "technique": {
+        "id": "T1592.002",
+        "name": "Gather Victim Host Information: Software",
+        "tactic": "Reconnaissance"
+      },
+      "host": "127.0.0.1",
+      "port": 63032,
+      "service": "ftp",
+      "detail": "vsFTPd 3.0.3",
+      "fix": "Hide versions where the software allows it (server_tokens off, ServerTokens Prod)."
+    },
+    {
+      "id": "8507026d44",
+      "rule": "version-disclosure",
+      "title": "Banner discloses software version",
+      "severity": "low",
+      "technique": {
+        "id": "T1592.002",
+        "name": "Gather Victim Host Information: Software",
+        "tactic": "Reconnaissance"
+      },
+      "host": "127.0.0.1",
+      "port": 63034,
+      "service": "mysql",
+      "detail": "MySQL 5.7.33",
+      "fix": "Hide versions where the software allows it (server_tokens off, ServerTokens Prod)."
+    },
+    {
+      "id": "8507036d44",
+      "rule": "version-disclosure",
+      "title": "Banner discloses software version",
+      "severity": "low",
+      "technique": {
+        "id": "T1592.002",
+        "name": "Gather Victim Host Information: Software",
+        "tactic": "Reconnaissance"
+      },
+      "host": "127.0.0.1",
+      "port": 63035,
+      "service": "memcached",
+      "detail": "memcached 1.6.21",
+      "fix": "Hide versions where the software allows it (server_tokens off, ServerTokens Prod)."
+    },
+    {
+      "id": "8507046d44",
+      "rule": "version-disclosure",
+      "title": "Banner discloses software version",
+      "severity": "low",
+      "technique": {
+        "id": "T1592.002",
+        "name": "Gather Victim Host Information: Software",
+        "tactic": "Reconnaissance"
+      },
+      "host": "127.0.0.1",
+      "port": 63036,
+      "service": "vnc",
+      "detail": "VNC 003.008",
+      "fix": "Hide versions where the software allows it (server_tokens off, ServerTokens Prod)."
+    },
+    {
+      "id": "ec20bb90df",
+      "rule": "unidentified",
+      "title": "Unidentified listener",
+      "severity": "info",
+      "host": "127.0.0.1",
+      "port": 63037,
+      "service": "unknown",
+      "detail": "silent",
+      "fix": "Find the owning process (ss -ltnp) and confirm it should be listening."
+    }
+  ],
+  "score": 100,
+  "changes": null
+}
