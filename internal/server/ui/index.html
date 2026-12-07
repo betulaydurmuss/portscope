@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>portscope</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="portscope home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" fill="#04131c" stroke="#22d3ee" stroke-opacity=".5"/>
+          <circle cx="20" cy="20" r="11.5" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+          <circle cx="20" cy="20" r="5" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+          <path d="M20 20L34 11A16 16 0 0 0 20 4z" fill="#22d3ee" fill-opacity=".35"/>
+          <path d="M20 20L34 11" stroke="#a5f3fc" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="27" cy="9.5" r="2.4" fill="#ff8c42"/>
+        </svg>
+        <span class="brand-text">port<b>scope</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Pages">
+        <p class="nav-label">Recon</p>
+        <a href="#/overview" data-page="overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm0 7h6v-5H4zm10 0h6v-9h-6zm0-16v5h6V4z"/></svg><span>Overview</span></a>
+        <a href="#/sonar" data-page="sonar"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9M12 12l6-6M12 7a5 5 0 1 0 5 5"/></svg><span>Sonar</span></a>
+        <a href="#/ports" data-page="ports"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 4v4M14 10v4M10 16v4"/></svg><span>Open ports</span></a>
+        <p class="nav-label">Assess</p>
+        <a href="#/findings" data-page="findings"><svg viewBox="0 0 24 24"><path d="M12 3 3 19h18zM12 10v4m0 3v.01"/></svg><span>Findings</span><em class="nav-count" id="nav-findings">0</em></a>
+        <a href="#/changes" data-page="changes"><svg viewBox="0 0 24 24"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg><span>Changes</span></a>
+        <a href="#/scans" data-page="scans"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-6"/></svg><span>Scan history</span></a>
+        <a href="#/attack" data-page="attack"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zm6 0h4v9h-4zm6 0h4v6h-4z"/></svg><span>ATT&amp;CK</span></a>
+        <p class="nav-label">System</p>
+        <a href="#/about" data-page="about"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6m0-9v.01"/></svg><span>About</span></a>
+      </nav>
+
+      <div class="side-foot">
+        <div class="live" id="live"><i></i><span>connecting</span></div>
+        <div class="prog"><div class="bar"><span id="prog-bar"></span></div><span id="prog-text">idle</span></div>
+        <div class="mode" id="mode">-</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Overview</h1>
+          <p id="page-sub" class="sub">-</p>
+        </div>
+        <div class="top-right">
+          <span class="chip mono" id="target-chip">-</span>
+          <button class="btn" id="scan-now">Scan now</button>
+        </div>
+      </header>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <div class="toast-stack" id="toasts" aria-live="assertive"></div>
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="viz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
