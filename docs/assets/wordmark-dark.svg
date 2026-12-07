@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="72" viewBox="0 0 380 72" role="img" aria-label="portscope">
+  <circle cx="36" cy="36" r="31" fill="#04131c" stroke="#22d3ee" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="36" cy="36" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+  <circle cx="36" cy="36" r="9" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+  <path d="M36 36L61 20A28 28 0 0 0 36 8z" fill="#22d3ee" fill-opacity=".35"/>
+  <path d="M36 36L61 20" stroke="#a5f3fc" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="49" cy="17" r="4" fill="#ff8c42"/>
+  <text x="84" y="46" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" letter-spacing="-1"><tspan fill="#a7c3cc">port</tspan><tspan fill="#a5f3fc" font-weight="700">scope</tspan></text>
+  <text x="86" y="63" font-family="Consolas, Menlo, monospace" font-size="10.5" letter-spacing="2.4" fill="#6a8792">PORTS &#183; FINGERPRINTS &#183; EXPOSURE</text>
+</svg>
